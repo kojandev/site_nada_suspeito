@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surpresa Especial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TELA DE LOGIN -->
+<div id="login-screen">
+  <h2>O que o seu pensamento diz?</h2>
+  <input type="password" id="password" placeholder="Senha...">
+  <button onclick="checkPassword()">Entrar na Surpresa</button>
+  <p id="error"></p>   <!-- ← Esse <p> tem que existir! -->
+</div>
+
+  <!-- TELA PRINCIPAL -->
+  <div id="main-screen">
+    <h1>Feliz Aniversário!!! 🎉</h1>
+    
+    <div class="message">
+      <p><strong>Parabéns [Nome da Pessoa]!</strong></p>
+      <p>Você é muito especial e merece esse dia incrível ❤️</p>
+    </div>
+
+    <h2>Fotos inesquecíveis</h2>
+    <div class="gallery" id="gallery">
+      <!-- Aqui você vai adicionar suas fotos facilmente -->
+    </div>
+
+    <h2>Programação do dia</h2>
+    <div class="events">
+      <p>🔥 Horário e local da festa...</p>
+      <p>🎁 Abertura dos presentes às XXh</p>
+      <p>🎂 Bolo e parabéns às XXh</p>
+    </div>
+
+    <p class="final-message">Espero que você goste da surpresa!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
